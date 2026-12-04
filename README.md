@@ -61,8 +61,8 @@ I am a cross-disciplinary project manager, educator, researcher, and technology 
 ## 🌱 Certifications and Examinations
 
 - Fire Protection Manager Training Certificate, China Productivity Center<br> *Issued November 2025; valid through November 2028*
+- TOEIC Listening and Reading 820 (L: 430, R: 390)<br> *September 2025*
 - Professional Exam for Anti-Money Laundering and Countering Terrorism Financing Specialist, Securities and Futures Institute<br> *Issued December 2024; valid through November 2027*
-- TOEIC Listening and Reading 815 (L: 420, R: 395)<br> *August 2024*
 - Google Analytics: Fundamentals and Advanced Concepts<br> *April-May 2024; Fundamentals certificate valid through April 2027*
 - LINE Official Account Expert<br> *March 2024*
 - Microsoft Introduction to Python for Data Science<br> *September 2018*

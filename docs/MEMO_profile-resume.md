@@ -27,8 +27,8 @@ Lyndon 明示最近職涯順序：
 ### 適合公開履歷
 
 - 防火管理人訓練合格證書，中國生產力中心，2025-11 核發，有效至 2028-11（已檢視原始影像）。
+- TOEIC Listening and Reading 820（L 430／R 390），2025-09 測驗（已檢視原始成績單影像；2026-12-05 更新，取代前次 2024-08 的 815 分）。
 - 防制洗錢與打擊資恐專業人員測驗成績合格證明，證券暨期貨市場發展基金會，2024-12 核發，有效至 2027-11（已檢視原始影像）。
-- TOEIC Listening and Reading 815（L 420／R 395），2024-08（檔名與原履歷既有內容）。
 - Google Analytics 進階概念，2024-05（檔名辨識，雲端原檔待可讀後複核）。
 - Google Analytics 基礎知識，2024-04，證書到期 2027-04（已逐頁渲染複核）。
 - LINE Official Account Expert，2024-03（原履歷既有，雲端原檔待可讀後複核）。
@@ -59,3 +59,4 @@ Lyndon 明示最近職涯順序：
 - GitHub Markdown API 渲染成功；履歷公開連結均回 200；敏感字串掃描未發現證號或身分識別碼。
 - 2026-09-01 GitHub API 與公開 Profile HTML 均已讀回 `Current Roles`、`ENVRIOLINK CORPORATION`、`Fire Protection Manager` 與 `Selected Professional Training`。
 - 2026-09-01 新增防制洗錢與打擊資恐專業人員測驗合格證明，並將 Profile 所有含日期區塊統一改為最新在前；GitHub API 與公開 Profile HTML 已讀回，分區排序及公開去敏均通過。
+- 2026-12-05 依最新成績單原件更新 TOEIC 為 820（L: 430, R: 390, September 2025）並依由近到遠排序移至防火管理人之後、防制洗錢之前；不公開任何證書字號或個資，push 後以 `git ls-remote` 與 GitHub API 讀回驗證。
