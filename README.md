@@ -1,4 +1,4 @@
-# Hi, I'm Lyndon Wu! 👋 [Blog](https://lynnywu.github.io/blog/)
+# Hi, I'm Lyndon (Yen-Lin) Wu! 👋 [Blog](https://lynnywu.github.io/blog/)
 
 ## 👤 Current Roles
 
