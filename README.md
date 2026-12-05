@@ -30,7 +30,7 @@ Cross-disciplinary project manager, operations practitioner, researcher, and edu
   *Clinical medical imaging research support (DICOM / AI-assisted analysis), workstation onboarding & electrical safety SOPs, and international conference presentation preparation.*
 - **March 2019 – April 2024** — **Project Manager & Executive Assistant to the CEO**, Hongru Education Institute<br>
   *End-to-end digital course replay platform deployment, website & IT maintenance, SOP standardization, staffing operations, and digital marketing.*
-- **September 2016 – July 2020** — **Research Assistant (Part-time)**, College of Technology Management, National Tsing Hua University<br>
+- **September 2016 – September 2020** — **Research Assistant (Part-time)**, College of Technology Management, National Tsing Hua University<br>
   *Econometric and statistical empirical research, large-scale data cleaning, and quantitative analysis for peer-reviewed publications.*
 - **October 2005 – January 2019** — **Division Assistant, Senior Officer, Precinct Chief & Branch Head**, Taoyuan Police Department<br>
   *24/7 command-center dispatch system rollout (National 3rd Place), on-premise NAS network modernization, forensic traffic accident reconstruction, and major disaster emergency response.*
