@@ -26,8 +26,8 @@ Cross-disciplinary project manager, operations practitioner, researcher, and edu
   *Web-based education services, automated data/media pipelines, multi-machine operations, cross-functional project delivery, and English instruction.*
 - **August 2024 – February 2025** — **Project & Compliance Specialist**, ENVRIOLINK CORPORATION (環盟國際企業股份有限公司)<br>
   *Public infrastructure project coordination, restricted-zone access & EHS compliance, QA audit corrective action reporting, and technical O&M document submissions.*
-- **June 2024 – August 2024** — **Research Assistant**, Chang Gung Memorial Hospital (Linkou Branch)<br>
-  *Clinical medical imaging research support (DICOM / AI-assisted analysis), workstation onboarding & electrical safety SOPs, and international conference presentation preparation.*
+- **June 2024 – August 2024** — **Research Assistant & Executive Assistant to Physician**, Chang Gung Memorial Hospital (Linkou Branch)<br>
+  *AI workstation maintenance, clinical medical imaging AI software R&D (LDCT, MRI, breast cancer, myocardial infarction) in collaboration with [TaiHao Medical](https://taihaomed.com/), workstation onboarding & electrical safety SOPs, and international conference presentation preparation.*
 - **March 2019 – April 2024** — **Project Manager & Executive Assistant to the CEO**, Hongru Education Institute<br>
   *End-to-end digital course replay platform deployment, website & IT maintenance, SOP standardization, staffing operations, and digital marketing.*
 - **September 2016 – September 2020** — **Research Assistant (Part-time)**, College of Technology Management, National Tsing Hua University<br>
