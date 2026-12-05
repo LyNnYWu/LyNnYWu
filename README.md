@@ -85,6 +85,7 @@ I am a cross-disciplinary project manager, educator, researcher, and technology 
 ## 📬 Get in Touch
 
 - [Email me](mailto:yanlinwu70@gmail.com)
+- Connect on [LinkedIn](https://www.linkedin.com/in/lyndonwu/)
 - Visit my [blog](https://lynnywu.github.io/blog/)
 
 Thanks for stopping by. Let's connect and explore how research, education, and technology can create practical impact. 🚀

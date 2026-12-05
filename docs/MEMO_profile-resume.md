@@ -60,3 +60,4 @@ Lyndon 明示最近職涯順序：
 - 2026-09-01 GitHub API 與公開 Profile HTML 均已讀回 `Current Roles`、`ENVRIOLINK CORPORATION`、`Fire Protection Manager` 與 `Selected Professional Training`。
 - 2026-09-01 新增防制洗錢與打擊資恐專業人員測驗合格證明，並將 Profile 所有含日期區塊統一改為最新在前；GitHub API 與公開 Profile HTML 已讀回，分區排序及公開去敏均通過。
 - 2026-12-05 依最新成績單原件更新 TOEIC 為 820（L: 430, R: 390, September 2025）並依由近到遠排序移至防火管理人之後、防制洗錢之前；不公開任何證書字號或個資，push 後以 `git ls-remote` 與 GitHub API 讀回驗證。
+- 2026-12-05 於 `Get in Touch` 補上變更後之公開 LinkedIn 連結（`https://www.linkedin.com/in/lyndonwu/`），push 後以 `git ls-remote` 與公開頁面讀回驗證。
