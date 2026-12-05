@@ -41,6 +41,7 @@ Cross-disciplinary project manager, operations practitioner, researcher, and edu
 
 ## 🎓 Education
 
+- **National Tsing Hua University**<br> *International Intercollegiate Ph.D. Program (iPhD), Doctoral Coursework (Withdrawn), entered 2018*
 - **National Tsing Hua University**<br> *Master of Public Policy and Management, 2016 – 2018*
 - **Central Police University**<br> *Bachelor of Science (BSc), Traffic Engineering, 2001 – 2005*
 

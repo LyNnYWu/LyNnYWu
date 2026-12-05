@@ -63,3 +63,4 @@ Lyndon 明示最近職涯順序：
 - 2026-12-05 於 `Get in Touch` 補上變更後之公開 LinkedIn 連結（`https://www.linkedin.com/in/lyndonwu/`），push 後以 `git ls-remote` 與公開頁面讀回驗證。
 - 2026-12-05 依 Lyndon 指示與原始證書對齊：移除已退學之清大 iPhD（原誤標 `Present`）、修正清大碩士學位名稱（移除 `MBA` 對齊公政碩士正本）與警大年份（`2001–2005`），並將「營造業甲級」修正為正本「營造業甲種」（補 `September 2024` 並依日期排序）；push 後以 `git ls-remote` 與公開頁面讀回驗證。
 - 2026-12-05 精修通用版個人自介（不綁定單一職缺）：將原本冗長的 5 段重複條列精簡為 6 大核心領域（補齊公共工程／環安衛合規領域），並為 6 段工作經歷各補 1 行去敏實績摘要、於 Achievements 補入全國第 3 名警網派遣專案與全國第 2 名三等特考，維持所有 10 項證照由近到遠排序與完整公開去敏原則。
+- 2026-12-05 依 Lyndon 指示於通用版 GitHub Profile 補回清大跨院國際博士班（iPhD）並誠實標註為 `Doctoral Coursework (Withdrawn), entered 2018`（不寫 `Present`、不推測退學年份），push 後讀回公開頁驗收。
