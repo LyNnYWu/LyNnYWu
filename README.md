@@ -54,22 +54,21 @@ I am a cross-disciplinary project manager, educator, researcher, and technology 
 
 ## 🎓 Education
 
-- National Tsing Hua University<br> *International Intercollegiate Ph.D. Program, 2018 – Present*
-- National Tsing Hua University<br> *Master of Business Administration (MBA) and Master of Public Policy and Management, 2016 – 2018*
-- Central Police University<br> *Bachelor of Science (BSc), Traffic Engineering, 2001 – 2004*
+- National Tsing Hua University<br> *Master of Public Policy and Management, 2016 – 2018*
+- Central Police University<br> *Bachelor of Science (BSc), Traffic Engineering, 2001 – 2005*
 
 ## 🌱 Certifications and Examinations
 
 - Fire Protection Manager Training Certificate, China Productivity Center<br> *Issued November 2025; valid through November 2028*
 - TOEIC Listening and Reading 820 (L: 430, R: 390)<br> *September 2025*
 - Professional Exam for Anti-Money Laundering and Countering Terrorism Financing Specialist, Securities and Futures Institute<br> *Issued December 2024; valid through November 2027*
+- Class-1 Manager of Occupational Safety and Health Affairs (Construction), Industrial Safety and Health Association of the R.O.C.<br> 營造業甲種職業安全衛生業務主管 *Issued September 2024*
 - Google Analytics: Fundamentals and Advanced Concepts<br> *April-May 2024; Fundamentals certificate valid through April 2027*
 - LINE Official Account Expert<br> *March 2024*
 - Microsoft Introduction to Python for Data Science<br> *September 2018*
 - Google Fundamentals of Digital Marketing<br> *August 2018*
 - Mandarin Tour Guide and Tour Escort Examination Certificates<br> *April 2016*
 - Civil Service Special Examination for Police Personnel, Third Level - Traffic Police<br> *November 2005*
-- Class-1 Manager of Occupational Safety and Health Affairs<br> 營造業甲級職業安全衛生業務主管
 
 ## 📚 Selected Professional Training
 
